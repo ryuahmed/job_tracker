@@ -1,0 +1,53 @@
+# Generic ATS / job board domains ignored when guessing the company name from sender email
+ATS_DOMAINS: set[str] = {
+    "greenhouse",
+    "lever",
+    "workday",
+    "myworkday",
+    "personio",
+    "personio-notifications",
+    "smartrecruiters",
+    "ashbyhq",
+    "icims",
+    "taleo",
+    "linkedin",
+    "indeed",
+    "stepstone",
+    "xing",
+    "join",
+    "recruitee",
+    "softgarden",
+    "breezy",
+    "teamtailor",
+    "workable",
+    "bamboohr",
+    "successfactors",
+}
+
+# Suffixes/prefixes stripped from sender display names (e.g., "Bosch Karriere" -> "Bosch")
+SENDER_NOISE_WORDS: list[str] = [
+    # English
+    "recruiting",
+    "recruitment",
+    "careers",
+    "career",
+    "talent",
+    "acquisition",
+    "hr",
+    "human resources",
+    "people",
+    "team",
+    "jobs",
+    "hiring",
+    "via linkedin",
+    "notifications",
+    "no-reply",
+    "noreply",
+    # German
+    "karriere",
+    "personalabteilung",
+    "personal",
+    "bewerbermanagement",
+    "bewerbung",
+    "stellenangebote",
+]
