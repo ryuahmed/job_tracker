@@ -48,6 +48,8 @@ class GmailFetcher:
 
             raw_msg = self.client.get_full_message(msg_id)
             event = self.parser.parse(raw_msg)
+            if event is None:
+                continue
             self.store.record_email_and_upsert_job(event)
             new_count += 1
 

@@ -12,6 +12,8 @@ class ApplicationStatus(str, Enum):
     OFFER = "Offer"
     REJECTED = "Rejected"
     GHOSTED = "Ghosted"
+    ONLINE = "Online"
+
 
 
 class EmailEvent(BaseModel):
